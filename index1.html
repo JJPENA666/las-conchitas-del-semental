@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Las Conchitas del Semental — Cevichería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="brand">
+      <img src="./Material_Photos/Logo.png-removebg-preview.png" alt="Logo Las Conchitas del Semental" class="nav-logo">
+      <span data-i18n="brandName">Las Conchitas del Semental</span>
+    </div>
+    <div class="nav-links">
+      <a href="#nosotros" data-i18n="navAbout">Nosotros</a>
+      <a href="#menu" data-i18n="navMenu">Menú</a>
+      <a href="#ubicacion" data-i18n="navLocation">Ubicación</a>
+    </div>
+    <div class="lang-toggle">
+      <button id="btn-es" class="active" onclick="setLang('es')">ES</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow" data-i18n="heroEyebrow">Cevichería · Quito</div>
+      <h1 data-i18n-html="heroTitle">Ceviche fresco, <em>directo del mar</em> a tu mesa.</h1>
+      <p class="lead" data-i18n="heroLead">Servimos concha, camarón y pescado preparados al momento, con la auténtica sazón de la costa ecuatoriana.</p>
+      <div class="cta-row">
+        <a href="#" class="btn btn-whatsapp" data-wa-es="Hola 👋, quiero ver el menú de Las Conchitas del Semental" data-wa-en="Hi 👋, I'd like to see the menu for Las Conchitas del Semental" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.14c-.24.68-1.4 1.3-1.93 1.35-.5.05-1.02.24-3.44-.72-2.9-1.16-4.77-4.08-4.92-4.27-.14-.19-1.18-1.56-1.18-2.98 0-1.42.75-2.11 1.02-2.4.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.13.63-.08.17-.21.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.22.55.34.07.13.07.72-.17 1.4z"/></svg>
+          <span data-i18n="heroCtaWa">Pedir por WhatsApp</span>
+        </a>
+        <a href="#ubicacion" class="btn btn-primary" data-i18n="heroCta1">Cómo llegar</a>
+        <a href="#menu" class="btn btn-ghost" data-i18n="heroCta2">Ver el menú</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="./Material_Photos/Logo.png-removebg-preview.png" alt="Logo Las Conchitas del Semental" class="hero-logo-img">
+      <div class="hero-stats"><strong>100%</strong><span data-i18n="heroStat">mariscos del día</span></div>
+    </div>
+  </div>
+  <div class="wave wave-anim">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#FFF8ED" d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,90 L0,90 Z"/></svg>
+  </div>
+</header>
+
+<section id="nosotros">
+  <div class="wrap about-grid">
+    <div class="about-card">
+      <span class="mono">// nuestra historia</span>
+      <h3 data-i18n="aboutCardTitle">De la playa a la sierra</h3>
+      <p data-i18n="aboutCardBody">Somos un local familiar ubicado en Quito. Traemos el marisco fresco cada mañana para que sientas la costa sin salir de la ciudad.</p>
+    </div>
+    <div class="about-list">
+      <div class="section-head" style="margin-bottom:0;">
+        <div class="eyebrow" data-i18n="aboutEyebrow">Nosotros</div>
+        <h2 data-i18n="aboutTitle">Por qué elegirnos</h2>
+      </div>
+      <div class="about-item">
+        <span class="num">01</span>
+        <div><h4 data-i18n="about1Title">Ingredientes del día</h4><p data-i18n="about1Body">Compramos directamente a proveedores de la costa; nada se congela más de 24 horas.</p></div>
+      </div>
+      <div class="about-item">
+        <span class="num">02</span>
+        <div><h4 data-i18n="about2Title">Receta familiar</h4><p data-i18n="about2Body">La sazón se ha transmitido por tres generaciones de la familia Semental.</p></div>
+      </div>
+      <div class="about-item">
+        <span class="num">03</span>
+        <div><h4 data-i18n="about3Title">Ambiente cercano</h4><p data-i18n="about3Body">Un espacio acogedor, ideal para comer en familia o con amigos.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="menuEyebrow">Menú</div>
+      <h2 data-i18n="menuTitle">La carta completa</h2>
+      <p data-i18n="menuLead">Del mar a la mesa: elige una categoría para ver los platos.</p>
+      <a href="#" class="btn btn-whatsapp" style="margin-top:20px;" data-wa-es="Hola 👋, quiero pedir el menú completo de Las Conchitas del Semental" data-wa-en="Hi 👋, I'd like to order the full menu from Las Conchitas del Semental" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.14c-.24.68-1.4 1.3-1.93 1.35-.5.05-1.02.24-3.44-.72-2.9-1.16-4.77-4.08-4.92-4.27-.14-.19-1.18-1.56-1.18-2.98 0-1.42.75-2.11 1.02-2.4.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.3.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.13.63-.08.17-.21.72-.84.91-1.13.19-.29.38-.24.63-.14.26.1 1.65.78 1.93.92.29.14.48.22.55.34.07.13.07.72-.17 1.4z"/></svg>
+        <span data-i18n="menuCtaWa">Ver menú completo por WhatsApp</span>
+      </a>
+    </div>
+
+    <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Categorías del menú"></div>
+    <div class="menu-items" id="menu-items"></div>
+    <p class="menu-footnote" data-i18n="menuFootnote">¿Antojo de algo más? Pregunta por nuestras empanaditas y bolones de verde.</p>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="locEyebrow">Ubicación</div>
+      <h2 data-i18n="locTitle">Visítanos</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card">
+        <h3 data-i18n="locCardTitle">Datos del local</h3>
+        <div class="loc-row"><span data-i18n="locAddressLabel">Dirección</span><span data-i18n="locAddressValue">Av. América N29-50, 170129 Quito</span></div>
+        <div class="loc-row"><span data-i18n="locHoursLabel">Horario</span><span data-i18n="locHoursValue">Lunes–Dom, 10:00–17:00</span></div>
+        <div class="loc-row"><span data-i18n="locPhoneLabel">Teléfono</span><span>0994190331</span></div>
+        <div class="loc-row"><span data-i18n="locParkingLabel">Parqueadero</span><span data-i18n="locParkingValue">Sí, gratuito</span></div>
+      </div>
+      <div class="map-placeholder">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d972.1682403470757!2d-78.49765777165152!3d-0.1909348245943897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59a67f289257b%3A0x49e3fc320d954905!2sLas%20Conchitas%20del%20Semental%20-%20Encebollados%20Ceviches%20Cazuelas%20Ostras%20Navajas%20Almuerzos%20Cevicherias!5e0!3m2!1ses!2sec!4v1787197093246!5m2!1ses!2sec" width="100%" height="320" style="border:0; border-radius:18px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="brand" style="font-size:1rem;">
+        <span data-i18n="brandName">Las Conchitas del Semental</span>
+      </div>
+      <p data-i18n="footerTag">Cevichería · Quito, Ecuador</p>
+    </div>
+    <div class="footer-note" data-i18n="footerNote">Proyecto académico — Instituto Yavirac - Inglés, nivel A2.2.</div>
+  </div>
+</footer>
+
+<script>
+const translations = {
+  es: {
+    brandName: "Las Conchitas del Semental",
+    navAbout: "Nosotros", navMenu: "Menú", navLocation: "Ubicación",
+    heroEyebrow: "Cevichería · Quito",
+    heroTitle: "Ceviche fresco, <em>directo del mar</em> a tu mesa.",
+    heroLead: "Servimos concha, camarón y pescado preparados al momento, con la auténtica sazón de la costa ecuatoriana.",
+    heroCta1: "Cómo llegar", heroCta2: "Ver el menú", heroCtaWa: "Pedir por WhatsApp", heroStat: "mariscos del día",
+    aboutEyebrow: "Nosotros", aboutTitle: "Por qué elegirnos",
+    aboutCardTitle: "De la playa a la sierra",
+    aboutCardBody: "Somos un local familiar ubicado en Quito. Traemos el marisco fresco cada mañana para que sientas la costa sin salir de la ciudad.",
+    about1Title: "Ingredientes del día", about1Body: "Compramos directamente a proveedores de la costa; nada se congela más de 24 horas.",
+    about2Title: "Receta familiar", about2Body: "La sazón se ha transmitido por tres generaciones de la familia Semental.",
+    about3Title: "Ambiente cercano", about3Body: "Un espacio acogedor, ideal para comer en familia o con amigos.",
+    menuEyebrow: "Menú", menuTitle: "La carta completa", menuLead: "Del mar a la mesa: elige una categoría para ver los platos.", menuCtaWa: "Ver menú completo por WhatsApp",
+    menuFootnote: "¿Antojo de algo más? Pregunta por nuestras empanaditas y bolones de verde.",
+    locEyebrow: "Ubicación", locTitle: "Visítanos", locCardTitle: "Datos del local",
+    locAddressLabel: "Dirección", locAddressValue: "Av. América N29-50, 170129 Quito",
+    locHoursLabel: "Horario", locHoursValue: "Lunes–Dom, 10:00–17:00",
+    locPhoneLabel: "Teléfono", locParkingLabel: "Parqueadero", locParkingValue: "Sí, gratuito",
+    footerTag: "Cevichería · Quito, Ecuador",
+    footerNote: "Proyecto académico — Instituto Yavirac - Inglés, nivel A2.2."
+  },
+  en: {
+    brandName: "Las Conchitas del Semental",
+    navAbout: "About", navMenu: "Menu", navLocation: "Location",
+    heroEyebrow: "Ceviche house · Quito",
+    heroTitle: "Fresh ceviche, <em>straight from the sea</em> to your table.",
+    heroLead: "We serve scallops, shrimp and fish prepared to order, with the authentic flavor of Ecuador's coast.",
+    heroCta1: "Get directions", heroCta2: "View the menu", heroCtaWa: "Order via WhatsApp", heroStat: "seafood, daily",
+    aboutEyebrow: "About us", aboutTitle: "Why choose us",
+    aboutCardTitle: "From the coast to the highlands",
+    aboutCardBody: "We're a family-run spot in Quito. We bring in fresh seafood every morning so you can taste the coast without leaving the city.",
+    about1Title: "Daily ingredients", about1Body: "We buy directly from coastal suppliers; nothing sits frozen for more than 24 hours.",
+    about2Title: "Family recipe", about2Body: "The seasoning has been passed down through three generations of the Semental family.",
+    about3Title: "Cozy atmosphere", about3Body: "A welcoming space, perfect for eating with family or friends.",
+    menuEyebrow: "Menu", menuTitle: "The full menu", menuLead: "From the sea to your table: pick a category to see the dishes.", menuCtaWa: "View full menu on WhatsApp",
+    menuFootnote: "Craving something else? Ask about our empanadas and green plantain bolones.",
+    locEyebrow: "Location", locTitle: "Visit us", locCardTitle: "Venue details",
+    locAddressLabel: "Address", locAddressValue: "Av. América N29-50, 170129 Quito",
+    locHoursLabel: "Hours", locHoursValue: "Mon–Sun, 10:00 AM–5:00 PM",
+    locPhoneLabel: "Phone", locParkingLabel: "Parking", locParkingValue: "Yes, free",
+    footerTag: "Ceviche house · Quito, Ecuador",
+    footerNote: "Academic project — Yavirac Institute, English level A2.2."
+  }
+};
+
+/* ---------- MENÚ COMPLETO CON MINIATURAS ---------- */
+const menuData = [
+  {
+    id: "entradas",
+    img: "./Material_Photos/localfuera.jfif",
+    es: "Entradas", en: "Starters",
+    items: [
+      { es: { name: "Ostras del Semental", detail: "Deliciosas ostras al natural, adobadas en su propia salsa como en la playa." }, en: { name: "Semental-Style Oysters", detail: "Fresh oysters served naturally, marinated in their own sauce, just like on the coast." }, price: "$9.90" },
+      { es: { name: "Navajas del Semental", detail: "Conchas blancas de mar asadas en su propia salsa al ajillo." }, en: { name: "Semental-Style Razor Clams", detail: "White sea razor clams grilled in garlic sauce." }, price: "$18.90" },
+      { es: { name: "Festival de Conchas", detail: "Tres clases de conchas asadas con su propia salsa, como en la playa." }, en: { name: "Scallop Festival", detail: "Three kinds of grilled scallops in their own sauce, coastal style." }, price: "$18.90" },
+      { es: { name: "Conchitas Asadas", detail: "Las mejores del mundo, acompañadas con patacones curtidos." }, en: { name: "Grilled Scallops", detail: "The best in the world, served with pickled patacones." }, price: "$18.90" },
+      { es: { name: "Picaditas a lo Semental", detail: "Completa con todos los mariscos, con la mejor sazón manabita." }, en: { name: "Semental-Style Sampler", detail: "A full seafood sampler with the best Manabí seasoning." }, price: "$18.90" },
+      { es: { name: "Cangrejos", detail: "Al natural, al ajillo o en su propia sopa, con la mejor sazón manabita." }, en: { name: "Crab", detail: "Served natural, garlic-style, or in its own broth, Manabí style." }, price: { es: "Consultar precio", en: "Ask for price" } },
+    ],
+  },
+  {
+    id: "viches",
+    img: "./Material_Photos/viches.png",
+    es: "Viches", en: "Viches",
+    items: [
+      { es: { name: "Viche de Pescado", detail: "Sopa espesa tradicional de pescado, plátano verde rallado y maní, servida con arroz." }, en: { name: "Fish Viche", detail: "Traditional thick soup of fish, grated green plantain and peanut, served with rice." }, price: "$6.90" },
+      { es: { name: "Viche de Calamar" }, en: { name: "Squid Viche" }, price: "$6.30" },
+      { es: { name: "Viche de Camarón" }, en: { name: "Shrimp Viche" }, price: "$7.90" },
+      { es: { name: "Viche Mixto" }, en: { name: "Mixed Viche" }, price: "$8.90" },
+      { es: { name: "Viche de Cangrejo" }, en: { name: "Crab Viche" }, price: "$8.90" },
+      { es: { name: "Viche Marinero a lo Semental" }, en: { name: "Semental-Style Seafood Viche" }, price: "$10.90" },
+    ],
+  },
+  {
+    id: "ceviches",
+    img: "./Material_Photos/ceviches.png",
+    es: "Ceviches", en: "Ceviche",
+    items: [
+      { es: { name: "Ceviche de Pescado", detail: "Pescado fresco marinado en limón, con cebolla curtida, tomate y cilantro; servido con chifles y tostado." }, en: { name: "Fish Ceviche", detail: "Fresh fish marinated in lime with pickled onion, tomato and cilantro; served with plantain chips and toasted corn." }, price: { es: "Consultar precio", en: "Ask for price" } },
+      { es: { name: "Ceviche Mixto", detail: "Combinación de varios mariscos (pescado, camarón, concha, calamar) marinados en limón y especias." }, en: { name: "Mixed Ceviche", detail: "A combination of seafood (fish, shrimp, scallop, squid) marinated in lime and spices." }, price: "$9.90" },
+      { es: { name: "Ceviche de Calamar" }, en: { name: "Squid Ceviche" }, price: { es: "Consultar precio", en: "Ask for price" } },
+      { es: { name: "Ceviche de Camarón" }, en: { name: "Shrimp Ceviche" }, price: "$8.90" },
+      { es: { name: "Ceviche de Concha" }, en: { name: "Scallop Ceviche" }, price: { es: "Consultar precio", en: "Ask for price" } },
+      { es: { name: "Ceviche Marinero a lo Semental" }, en: { name: "Semental-Style Seafood Ceviche" }, price: "$12.90" },
+    ],
+  },
+  {
+    id: "arroz",
+    img: "./Material_Photos/arroz.png",
+    es: "Arroz", en: "Rice",
+    items: [
+      { es: { name: "Arroz Marinero a lo Semental", detail: "Generoso arroz salteado con mariscos (conchas, calamares, camarones), verduras y un toque de plátano frito." }, en: { name: "Semental-Style Seafood Rice", detail: "A generous stir-fried rice with mixed seafood (scallop, squid, shrimp), vegetables and a touch of fried plantain." }, price: "$10.90" },
+      { es: { name: "Arroz con Camarón" }, en: { name: "Shrimp Rice" }, price: "$8.90" },
+      { es: { name: "Camarón al Ajillo", detail: "Arroz acompañado de camarones salteados en salsa de ajo y especias." }, en: { name: "Garlic Shrimp", detail: "Rice served with shrimp sautéed in garlic sauce and spices." }, price: "$9.90" },
+      { es: { name: "Arroz Mixto" }, en: { name: "Mixed Seafood Rice" }, price: "$10.90" },
+      { es: { name: "Arroz con Concha" }, en: { name: "Scallop Rice" }, price: "$8.90" },
+      { es: { name: "Arroz con Calamar" }, en: { name: "Squid Rice" }, price: "$8.90" },
+    ],
+  },
+  {
+    id: "encocados",
+    img: "./Material_Photos/encocados.png",
+    es: "Encocados", en: "Coconut Stews",
+    items: [
+      { es: { name: "Encocado de Pescado", detail: "Pescado fresco en cremosa salsa de coco con especias tradicionales; se sirve con arroz blanco." }, en: { name: "Fish Encocado", detail: "Fresh fish cooked in a creamy coconut sauce with traditional spices; served with white rice." }, price: "$8.90" },
+      { es: { name: "Encocado Marinero a lo Semental", detail: "Festín de mariscos variados (pescado, camarón, concha) en salsa de coco." }, en: { name: "Semental-Style Seafood Encocado", detail: "A feast of mixed seafood (fish, shrimp, scallop) cooked in our signature coconut sauce." }, price: "$12.90" },
+      { es: { name: "Encocado Mixto" }, en: { name: "Mixed Encocado" }, price: "$9.90" },
+      { es: { name: "Encocado de Camarón" }, en: { name: "Shrimp Encocado" }, price: "$8.90" },
+      { es: { name: "Encocado de Calamar" }, en: { name: "Squid Encocado" }, price: "$8.90" },
+    ],
+  },
+  {
+    id: "pargos",
+    img: "./Material_Photos/pargos.png",
+    es: "Pargos y Camarones", en: "Snapper & Shrimp",
+    items: [
+      { es: { name: "Pargo Frito", detail: "Pargo entero frito hasta quedar dorado y crujiente, con arroz, ensalada y patacones." }, en: { name: "Fried Snapper", detail: "Whole snapper fried until golden and crisp, served with rice, salad and fried plantain." }, price: "$10.90" },
+      { es: { name: "Pargo a lo Macho", detail: "Pargo frito cubierto con salsa picante de mariscos y verduras." }, en: { name: "Spicy Snapper", detail: "Fried snapper topped with a spicy seafood and vegetable sauce." }, price: "$12.90" },
+      { es: { name: "Pargo Bistec" }, en: { name: "Snapper Steak" }, price: "$10.90" },
+      { es: { name: "Camarón a la Plancha" }, en: { name: "Grilled Shrimp" }, price: "$10.90" },
+      { es: { name: "Camarón Apanado" }, en: { name: "Breaded Shrimp" }, price: "$8.90" },
+      { es: { name: "Langostino al Ajillo" }, en: { name: "Garlic Prawns" }, price: "$12.90" },
+      { es: { name: "Langostino a la Plancha" }, en: { name: "Grilled Prawns" }, price: "$12.90" },
+    ],
+  },
+  {
+    id: "menestras",
+    img: "./Material_Photos/menestras.png",
+    es: "Menestras Mar y Tierra", en: "Surf & Turf Sides",
+    items: [
+      { es: { name: "Bandera", detail: "Ceviche de camarón, guatita y seco de pollo o carne, servido sobre arroz." }, en: { name: "Bandera (Combo Plate)", detail: "Shrimp ceviche, tripe stew and chicken or beef seco, served over rice." }, price: "$12.90" },
+      { es: { name: "Guatita" }, en: { name: "Guatita (Tripe Stew)" }, price: "$4.90" },
+      { es: { name: "Secos (pollo, carne, costilla, chancho)" }, en: { name: "Seco Stew (chicken, beef, rib or pork)" }, price: "$4.90" },
+      { es: { name: "Alitas BBQ" }, en: { name: "BBQ Wings" }, price: "$6.90" },
+      { es: { name: "Menestra con Carne Asada", detail: "Solo fines de semana." }, en: { name: "Lentils with Grilled Beef", detail: "Weekends only." }, price: "$6.90" },
+      { es: { name: "Menestra con Lomo" }, en: { name: "Lentils with Pork Loin" }, price: "$6.90" },
+      { es: { name: "Menestra con Pollo" }, en: { name: "Lentils with Chicken" }, price: "$6.90" },
+      { es: { name: "Menestra con Chuleta" }, en: { name: "Lentils with Pork Chop" }, price: "$6.90" },
+      { es: { name: "Corvina en Salsa de Marisco" }, en: { name: "Sea Bass in Seafood Sauce" }, price: "$12.30" },
+      { es: { name: "Corvina al Ajillo" }, en: { name: "Garlic Sea Bass" }, price: "$7.90" },
+      { es: { name: "Corvina en Bistec" }, en: { name: "Sea Bass Steak" }, price: "$7.90" },
+      { es: { name: "Corvina Apanada" }, en: { name: "Breaded Sea Bass" }, price: "$7.90" },
+      { es: { name: "Corvina Frita" }, en: { name: "Fried Sea Bass" }, price: "$7.90" },
+    ],
+  },
+  {
+    id: "encebollados",
+    img: "./Material_Photos/encebollados.png",
+    es: "Encebollados y Sopas", en: "Encebollado & Soups",
+    items: [
+      { es: { name: "Encebollado de Pescado", detail: "Sopa tradicional ecuatoriana de pescado albacora, yuca, cebolla curtida y cilantro; con chifles y verde frito." }, en: { name: "Fish Encebollado", detail: "Traditional Ecuadorian soup with albacore fish, cassava, pickled red onion and cilantro; served with plantain chips and fried green plantain." }, price: { es: "Junior $2.80 / Normal $4.00", en: "Junior $2.80 / Regular $4.00" } },
+      { es: { name: "Encebollado Chuchaqui Loco", detail: "Variante más contundente, con más pescado y guarniciones." }, en: { name: "Chuchaqui Loco Encebollado", detail: "A heartier version with extra fish and sides." }, price: "$9.90" },
+      { es: { name: "Encebollado Chuchaqui Especial" }, en: { name: "Chuchaqui Especial Encebollado" }, price: "$12.90" },
+      { es: { name: "Encebollado Mixto" }, en: { name: "Mixed Encebollado" }, price: "$7.90" },
+      { es: { name: "Sopa de Bola de Verde" }, en: { name: "Green Plantain Ball Soup" }, price: "$4.90" },
+      { es: { name: "Sopa de Bola de Verde Especial" }, en: { name: "Special Green Plantain Ball Soup" }, price: "$7.90" },
+      { es: { name: "Sopa de Bola de Verde Marinera" }, en: { name: "Seafood Green Plantain Ball Soup" }, price: "$10.90" },
+      { es: { name: "Sopa de Mariscos a lo Semental" }, en: { name: "Semental-Style Seafood Soup" }, price: "$10.90" },
+      { es: { name: "Caldo de Bagre" }, en: { name: "Catfish Broth" }, price: "$6.90" },
+    ],
+  },
+  {
+    id: "cazuelas",
+    img: "./Material_Photos/cazuelas.png",
+    es: "Cazuelas", en: "Clay-Pot Stews",
+    items: [
+      { es: { name: "Cazuela de Pescado", detail: "Plátano verde rallado y pescado fresco, cocinado en cazuela de barro." }, en: { name: "Fish Cazuela", detail: "Grated green plantain and fresh fish, slow-cooked in a clay pot." }, price: "$8.90" },
+      { es: { name: "Cazuela de Calamar" }, en: { name: "Squid Cazuela" }, price: "$8.90" },
+      { es: { name: "Cazuela de Camarón" }, en: { name: "Shrimp Cazuela" }, price: "$8.90" },
+      { es: { name: "Cazuela Mixta" }, en: { name: "Mixed Cazuela" }, price: "$9.90" },
+      { es: { name: "Cazuela Marinera a lo Semental" }, en: { name: "Semental-Style Seafood Cazuela" }, price: "$10.90" },
+    ],
+  },
+  {
+    id: "completas",
+    img: "./Material_Photos/completas.png",
+    es: "Completas", en: "Combo Plates",
+    items: [
+      { es: { name: "Completa 1", detail: "Filete de corvina, encocado de camarón, arroz blanco, menestra y patacones." }, en: { name: "Combo 1", detail: "Sea bass fillet, shrimp encocado, white rice, lentils and patacones." }, price: "$8.90" },
+      { es: { name: "Completa 2", detail: "Ceviche mixto, filete de corvina, arroz blanco y patacones." }, en: { name: "Combo 2", detail: "Mixed ceviche, sea bass fillet, white rice and patacones." }, price: "$8.90" },
+      { es: { name: "Completa 3", detail: "Arroz con concha, camarones apanados, filete de corvina y patacones." }, en: { name: "Combo 3", detail: "Scallop rice, breaded shrimp, sea bass fillet and patacones." }, price: "$9.90" },
+      { es: { name: "Super Semental 4", detail: "Ceviche mixto, arroz marinero, filete de pescado y patacones." }, en: { name: "Super Semental 4", detail: "Mixed ceviche, seafood rice, fish fillet and patacones." }, price: "$18.90" },
+      { es: { name: "Macho Semental 5", detail: "Ceviche de ostras, arroz marinero, concha navaja y patacones." }, en: { name: "Macho Semental 5", detail: "Oyster ceviche, seafood rice, razor clam and scallop, and patacones." }, price: "$22.90" },
+    ],
+  },
+];
+
+let activeMenuCategory = menuData[0].id;
+
+function renderMenuTabs(lang){
+  const tabsEl = document.getElementById('menu-tabs');
+  tabsEl.innerHTML = menuData.map(cat => `
+    <button class="menu-tab${cat.id === activeMenuCategory ? ' active' : ''}" data-cat="${cat.id}" role="tab" aria-selected="${cat.id === activeMenuCategory}">
+      <img src="${cat.img}" alt="${cat[lang]}" class="tab-thumb" onerror="this.style.display='none'">
+      <span>${cat[lang]}</span>
+    </button>
+  `).join('');
+  
+  tabsEl.querySelectorAll('.menu-tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeMenuCategory = btn.getAttribute('data-cat');
+      const currentLang = document.documentElement.lang || 'es';
+      renderMenuTabs(currentLang);
+      renderMenuItems(currentLang);
+    });
+  });
+}
+
+function renderMenuItems(lang){
+  const itemsEl = document.getElementById('menu-items');
+  const cat = menuData.find(c => c.id === activeMenuCategory) || menuData[0];
+  
+  itemsEl.innerHTML = `
+    <div class="category-header">
+      <img src="${cat.img}" alt="${cat[lang]}" class="cat-thumb-large" onerror="this.style.display='none'">
+      <h3>${cat[lang]}</h3>
+    </div>
+    <div class="menu-item-grid">
+      ${cat.items.map(item => {
+        const name = item[lang].name;
+        const detail = item[lang].detail || '';
+        const price = typeof item.price === 'string' ? item.price : item.price[lang];
+        return `
+          <div class="menu-item-row">
+            <div class="menu-item-text">
+              <h4>${name}</h4>
+              ${detail ? `<p>${detail}</p>` : ''}
+            </div>
+            <span class="menu-item-price">${price}</span>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function renderMenu(lang){
+  renderMenuTabs(lang);
+  renderMenuItems(lang);
+}
+
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.getElementById('btn-es').classList.toggle('active', lang==='es');
+  document.getElementById('btn-en').classList.toggle('active', lang==='en');
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const key = el.getAttribute('data-i18n');
+    if(translations[lang][key]) el.textContent = translations[lang][key];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{
+    const key = el.getAttribute('data-i18n-html');
+    if(translations[lang][key]) el.innerHTML = translations[lang][key];
+  });
+  renderMenu(lang);
+  updateWhatsappLinks(lang);
+}
+
+/* ---------- WHATSAPP ---------- */
+const WHATSAPP_NUMBER = "593994190331";
+
+function updateWhatsappLinks(lang){
+  document.querySelectorAll('[data-wa-es]').forEach(el=>{
+    const text = lang === 'en' ? el.getAttribute('data-wa-en') : el.getAttribute('data-wa-es');
+    el.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const lang = document.documentElement.lang || 'es';
+  renderMenu(lang);
+  updateWhatsappLinks(lang);
+});
+</script>
+
+</body>
+</html>
